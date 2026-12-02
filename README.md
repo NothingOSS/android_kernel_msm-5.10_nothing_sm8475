@@ -26,6 +26,8 @@
   - Merge GKI patches: android12-5.10-2026-04_r1..android12-5.10-2026-04_r2
   - Merge GKI patches: android12-5.10-2026-04_r2..android12-5.10-2026-04_r3
 
+- NOS 4.1(Pong-B4.1-261014-1615)
+  - No new kernel or DTS update patches in this release.
 
 # How do I submit patches to Android Common Kernels
 
