@@ -5985,6 +5985,7 @@ retry:
 			    rc_num, ret);
 		if (retry++ < LINK_TRAINING_RETRY_MAX_TIMES) {
 			cnss_pr_dbg("Retry PCI link training #%d\n", retry);
+			msleep(LINK_TRAINING_RETRY_DELAY_MS * retry);
 			goto retry;
 		} else {
 			goto out;
